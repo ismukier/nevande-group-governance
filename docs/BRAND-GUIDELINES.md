@@ -42,7 +42,7 @@
 - Do not alter logos in any way.
 
 ### Cross-brand Identity (Nevande Group as Parent)
-- Position Névande Group as the premium umbrella for all brands.
+- Position Névande Group as the premium umbrella for all brands.
 - Maintain a cohesive visual style across all brands that reflects the parent company’s values.
 
 ---
