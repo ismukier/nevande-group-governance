@@ -1,0 +1,13 @@
+# Enforce UTF-8 encoding and normalize line endings for all text files
+* text=auto eol=lf
+
+# Markdown documents
+*.md text eol=lf
+
+# Explicitly mark binary files to avoid corruption
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
